@@ -5,8 +5,8 @@ __Tshark:__ Command line version of Wireshark.
 
 Wireshark and Tshark shoould both be installed onto the laptop and configured to analyze the pcap dump from the network wiretap.
 
-<img src='images/elastic_search.png' width= 20% height=20% ALIGN="left"/>
-![](images/elastic_search.png) Open-source search and analytics engine that is installed on the laptop.  
+<img src='images/elastic_search.png' width= 30% height=30% ALIGN="left"/>
+Open-source search and analytics engine that is installed on the laptop.  
 
 ![](images/kibana-logo.png) Web interface that is used to visualize the Elasticsearch data.
 
