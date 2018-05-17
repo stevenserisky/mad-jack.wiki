@@ -241,7 +241,7 @@ __Check Alarms:__
 
       ii. Relative tab - input the desired time range.
 
-      ![]()
+      ![](images/Tim Range Relative.png)
 
       iii. Absolute tab - input the desired time range.
 
