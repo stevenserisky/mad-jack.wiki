@@ -61,3 +61,222 @@ __View the Dashboard:__
 1. Click the Dashboard option (left side menu).
 
 2. Navigate through the entries.
+
+
+__Watcher Configuration steps:__
+
+1. Click the Sentinl  option (left side menu).
+
+2. Click on the New tab (top row).
+
+3. Click on + Watcher (upper left).
+
+4. In the General tab:
+
+  ![](images/Watcher tab General.png)
+
+      a. Go to the Title box. Type in the name of the watcher.
+
+      b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
+
+5. In the Input tab:
+
+  ![](images/Watcher tab Input.png)
+
+      a. Go to the Title box. Type in the name of the input section of the script (or alternatively select one that was already created from the drop down menu).
+
+      b. Go to the Body box. If writing a new script, put the Input code here.
+
+6. In the Condition tab:
+
+  ![](images/Watcher tab Condition.png)
+
+      a. Go to the Title box. Type in the name of the condition section of the script (or alternatively select one that was already created from the drop-down menu).
+
+      b. Go to the Body box. If writing a new script, put the Condition code here.
+
+7. In the Transform tab:
+
+  ![](images/Watcher tab Transform.png)
+
+      a. Go to the Title box. Type in the name of the transform section of the script (or alternatively select one that was already created from the drop-down menu).
+
+      b. Go to the Body box. If writing a new script, put the Transform code here.
+
+8. In the Actions tab:
+
+ ![](images/Watcher tab Actions.png)
+
+      a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete button. Click yes in the pop-up window.
+
+      b. Expand the Add action drop down menu. Select webhook.
+
+      c. Click the > in the New webhook action box (right side of the box).  
+
+      d. Check the alarm box.
+
+      e. Check the save payload box ONLY if you want the watcher to save the payload (packet information such as IP addresses, etc.)
+
+      f. Customize the title.
+
+      g. Select POST from the Method drop down menu.
+
+      h. Input the Host's IP address.
+
+      i. Input the port number.
+
+      j. Input the path (/).
+
+      k. Input:  
+```
+              { "message": "Found {{payload.hits.total}} Events", "payload": "{{payload.hits.total}}" }
+```
+      l. Input:
+```
+              {
+
+               "Content-Type": "application/json"
+
+              }
+```
+      m. Click Save in the upper right-hand corner of screen.
+
+9. Select the Raw tab to see the entire script at once.  
+
+  ![](images/Watcher tab Raw.png)
+
+      a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script from here, it is more preferable to use the tabs as described in steps 4 through 8.
+
+
+__Execute a watcher automatically:__
+
+
+1. Click the Sentinl  option (left side menu).
+
+2. Go to the Watchers tab.
+
+3. Enable the watcher by moving the slider button (under ACTIONS) to the right. The watcher will now automatically execute as scheduled in the script.  
+
+  ![](images/watcher tool bar 4.png)
+
+4. Moving the slider to the left will disable the watcher.
+
+  ![](images/watcher tool bar off.png)
+
+__Execute a watcher manually:__
+
+1. Click the Sentinl  option (left side menu).
+
+2. Go to the Watchers tab.
+
+  ![](images/Sentinl bar Watcher.png)
+
+3. Click the circle (under ACTIONS).  
+
+  ![](images/watcher tool bar 2.png)
+
+4. The watcher will execute immediately one time.
+
+
+
+__Edit a watcher:__
+
+1. Click the __Sentinl__  option (left side menu).
+
+2. Go to the __Watchers__ tab.
+
+  ![](images/Sentinl bar Watcher.png)
+
+3. Click the three dots (under ACTIONS).
+
+  ![](images/watcher tool bar 1.png)
+
+4. Edit the script (see __Watcher Configuration Steps__ for steps).
+
+__Delete a watcher:__
+
+1. Click the Sentinl option (left side menu).
+
+2. Go to the Watchers tab.
+
+  ![](images/Sentinl bar Watcher.png)
+
+3. Click the trashcan (under ACTIONS). WARNING: This will permanently delete the watcher.
+
+   ![](images/watcher tool bar 3.png)
+
+__Check Alarms:__
+
+1. Click the Sentinl  option (left side menu).
+
+2. Go to the ALARMS tab.
+
+    ![](images/Alarm List.jpg)
+
+    a. Select an alarm from the list.
+
+    b. Click the three dots to view the information and/or payload.
+
+      ![](images/alarm tool bar - dots.png)
+
+    c. Click the trashcan to delete the alarm.  
+
+      ![](images/alarm tool bar - trash.png)
+
+    NOTE: List will be empty if there are no alarms during the selected time-period.
+
+    ![](images/No Alarms.png)
+
+3. Change the time-period:
+
+    a. Click the clock icon/time-period in the upper right-hand corner.     
+
+    ![](images/No Alarms.png)  
+
+    b. Choose one of the following options:
+
+      i. Quick tab - Select one of the time ranges from the list.
+
+      ![](images/Time Range Quick.png)
+
+      ii. Relative tab - input the desired time range.
+
+      ![](images/Time Range Relative.png)
+
+      iii. Absolute tab - input the desired time range.
+
+      ![](images/Time Range Absolute.png)
+
+__SSH into the Safehouse AP__
+
+1. Open terminal window (keyboard shortcut: command t).
+
+2. Enter "ssh" followed by the username@IPaddress
+
+      For example:
+
+      ssh jsmith@192.168.0.2
+
+3. Enter password.
+
+4. Type the desired submenu (left column) to navigate through the options.
+
+__Access Safehouse AP through Web interface__
+
+1. Open a browser window.
+
+2. Type the Safehouse AP's IP address into the address bar.
+
+3. Enter username.
+
+4. Enter password.
+
+5. Navigate through the menus (left hand side).
+
+__Useful Linux terminal commands__
+
+1. Open a terminal window (keyboard shortcut: command t)
+
+2. Type the following command to show all running docker processes
+
+3. Type the following to shut down the laptop:
