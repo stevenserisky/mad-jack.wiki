@@ -1,0 +1,31 @@
+__Wireshark:__ Open source network protocol analyzer (or sniffer) – It allows us to see what is happening on the network (analyzes the contents of packets being received and sent).  
+
+__Tshark:__ Command line version of Wireshark.  
+
+Wireshark and Tshark shoould both be installed onto the laptop and configured to analyze the pcap dump from the network wiretap.
+
+__Elasticsearch:__ Open-source search and analytics engine that is installed on the laptop.  
+
+__Kibana:__ Web interface that is used to visualize the Elasticsearch data.
+
+__Logstash:__ Tool for collecting, parsing, and storing logs for future use.
+
+-Elasticsearch/Kibana should be installed in a docker container on the cyber laptop.
+
+-A pcap index in Elasticsearch should be created into which all the packets from the wiretap are dumped.
+
+-A logstash index should be created into which the syslogs from the Safehouse access point are downloaded.
+
+__SentiNL Watcher:__ Plugin for Elasticsearch that allows the creation of watcher (alert) scripts written in JSon that search for and report anomalies. Json (JavaScript Object Notation) is a lightweight subset of the JavaScript programming language which is used for transferring data.  
+
+__Webhook:__ Event notification via HTTP POST (occurs when something happens and posts the message).
+
+Each watcher uses a webhook that downloads "hits" into an Elasticsearch index.
+
+The "hits" automatically generate an event in the Safehouse 3d model such as turning an icon into a different color. This means that a potential malicious event has been detected.
+
+The following five Watchers were created:
+
+** Table goes here **
+
+See Appendix C to view the watcher scripts 
