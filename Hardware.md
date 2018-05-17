@@ -2,6 +2,6 @@ __System:__ Laptop running POP!_ OS (Ubuntu Linux) which is tethered to the Safe
 
 __External Hard drive:__ Extra storage for the laptop to help with storage of pcap data.
 
-__Network TAP (USR4503):__ This is an external monitoring device that is placed (undetected) on the network to capture all incoming and outgoing traffic. :USR4503.png: It dumps all the intercepted packets (packet capture [pcap] data) onto the laptop.
+__Network TAP (USR4503):__ This is an external monitoring device that is placed (undetected) on the network to capture all incoming and outgoing traffic. ![](USR4503.png) It dumps all the intercepted packets (packet capture [pcap] data) onto the laptop.
 
-:Inline Tap Solution.gif:
+![](Inline Tap Solution.gif)
