@@ -241,7 +241,7 @@ __Check Alarms:__
 
       ii. Relative tab - input the desired time range.
 
-      ![](images/Tim Range Relative.png)
+      ![](images/Time Range Relative.png)
 
       iii. Absolute tab - input the desired time range.
 
@@ -275,8 +275,8 @@ __Access Safehouse AP through Web interface__
 
 __Useful Linux terminal commands__
 
-1. Open a terminal window (keyboard shortcut: command t)
+1. Open a terminal window (keyboard shortcut: command t).
 
-2. Type the following command to show all running docker processes
+2. Type the following command to show all running docker processes.
 
 3. Type the following to shut down the laptop:
