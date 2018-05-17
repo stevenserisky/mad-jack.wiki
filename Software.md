@@ -4,11 +4,11 @@ __Tshark:__ Command line version of Wireshark.
 
 Wireshark and Tshark shoould both be installed onto the laptop and configured to analyze the pcap dump from the network wiretap.
 
-__Elasticsearch:__ Open-source search and analytics engine that is installed on the laptop.  
+![](images/elastic_search.png) Open-source search and analytics engine that is installed on the laptop.  
 
-__Kibana:__ Web interface that is used to visualize the Elasticsearch data.
+![](images/kibana-logo.png) Web interface that is used to visualize the Elasticsearch data.
 
-__Logstash:__ Tool for collecting, parsing, and storing logs for future use.
+![](images/Logstash_logo.png) Tool for collecting, parsing, and storing logs for future use.
 
 - Elasticsearch/Kibana should be installed in a docker container on the cyber laptop.
 
@@ -16,9 +16,9 @@ __Logstash:__ Tool for collecting, parsing, and storing logs for future use.
 
 - A logstash index should be created into which the syslogs from the Safehouse access point are downloaded.
 
-__SentiNL Watcher:__ Plugin for Elasticsearch that allows the creation of watcher (alert) scripts written in JSon that search for and report anomalies. Json (JavaScript Object Notation) is a lightweight subset of the JavaScript programming language which is used for transferring data.  
+![](Sentinl_logo.png) Plugin for Elasticsearch that allows the creation of watcher (alert) scripts written in JSon that search for and report anomalies. Json (JavaScript Object Notation) is a lightweight subset of the JavaScript programming language which is used for transferring data.  
 
-__Webhook:__ Event notification via HTTP POST (occurs when something happens and posts the message).
+![](Webhooks.png) Event notification via HTTP POST (occurs when something happens and posts the message).
 
 Each watcher uses a webhook that downloads "hits" into an Elasticsearch index.
 
@@ -26,6 +26,6 @@ The "hits" automatically generate an event in the Safehouse 3d model such as tur
 
 The following five Watchers were created:
 
-** Table goes here **
+![](Watcher_table.png)
 
 See Appendix C to view the watcher scripts
