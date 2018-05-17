@@ -1,4 +1,5 @@
-![](images/wireshark_logo.png) Open source network protocol analyzer (or sniffer) – It allows us to see what is happening on the network (analyzes the contents of packets being received and sent).  
+![](images/wireshark_logo.png) Open source network protocol analyzer (or sniffer) – It allows us to see what is happening on the network (analyzes the contents of packets being receive
+  d and sent).  
 
 __Tshark:__ Command line version of Wireshark.  
 
@@ -16,9 +17,9 @@ Wireshark and Tshark shoould both be installed onto the laptop and configured to
 
 - A logstash index should be created into which the syslogs from the Safehouse access point are downloaded.
 
-![](Sentinl_logo.png) Plugin for Elasticsearch that allows the creation of watcher (alert) scripts written in JSon that search for and report anomalies. Json (JavaScript Object Notation) is a lightweight subset of the JavaScript programming language which is used for transferring data.  
+![](images/Sentinl_logo.png) Plugin for Elasticsearch that allows the creation of watcher (alert) scripts written in JSon that search for and report anomalies. Json (JavaScript Object Notation) is a lightweight subset of the JavaScript programming language which is used for transferring data.  
 
-![](Webhooks.png) Event notification via HTTP POST (occurs when something happens and posts the message).
+![](images/Webhooks.png) Event notification via HTTP POST (occurs when something happens and posts the message).
 
 Each watcher uses a webhook that downloads "hits" into an Elasticsearch index.
 
@@ -26,6 +27,6 @@ The "hits" automatically generate an event in the Safehouse 3d model such as tur
 
 The following five Watchers were created:
 
-![](Watcher_table.png)
+![](images/Watcher_table.png)
 
 See Appendix C to view the watcher scripts
