@@ -5,12 +5,12 @@ __Tshark:__ Command line version of Wireshark.
 
 Wireshark and Tshark shoould both be installed onto the laptop and configured to analyze the pcap dump from the network wiretap.
 
-<img src='images/elastic_search.png' width= 30% height=30% ALIGN="left"/>
-Open-source search and analytics engine that is installed on the laptop.  
+<img src='images/elastic_search.png' width= 30% height=30% ALIGN="left"/> Open-source search and analytics engine that is installed on the laptop.  
 
-![](images/kibana-logo.png) Web interface that is used to visualize the Elasticsearch data.
+<img src='images/kibana-logo.png' width= 20% height=20% ALIGN="left"/> Web interface that is used to visualize the Elasticsearch data.
 
-![](images/Logstash_logo.png) Tool for collecting, parsing, and storing logs for future use.
+<img src='images/Logstash_logo.png' width= 20% height=20% ALIGN="left"/>
+Tool for collecting, parsing, and storing logs for future use.
 
 - Elasticsearch/Kibana should be installed in a docker container on the cyber laptop.
 
@@ -18,9 +18,10 @@ Open-source search and analytics engine that is installed on the laptop.
 
 - A logstash index should be created into which the syslogs from the Safehouse access point are downloaded.
 
-![](images/Sentinl_logo.png) Plugin for Elasticsearch that allows the creation of watcher (alert) scripts written in JSon that search for and report anomalies. Json (JavaScript Object Notation) is a lightweight subset of the JavaScript programming language which is used for transferring data.  
+<img src='images/Sentinl_logo.png' width= 10% height=10% ALIGN="left"/>Plugin for Elasticsearch that allows the creation of watcher (alert) scripts written in JSon that search for and report anomalies. Json (JavaScript Object Notation) is a lightweight subset of the JavaScript programming language which is used for transferring data.  
 
-![](images/Webhooks.png) Event notification via HTTP POST (occurs when something happens and posts the message).
+
+<img src='images/Webhooks.png' width= 20% height=20% ALIGN="left"/>Event notification via HTTP POST (occurs when something happens and posts the message).
 
 Each watcher uses a webhook that downloads "hits" into an Elasticsearch index.
 
