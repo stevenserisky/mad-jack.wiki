@@ -147,7 +147,7 @@ __Watcher Configuration steps:__
   <br><br><br><br>
   a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script from here, it is more preferable to use the tabs as described in steps 4 through 8.
   <br>
-  
+
 __Execute a watcher automatically:__
 
 
