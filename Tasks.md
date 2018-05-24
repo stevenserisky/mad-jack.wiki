@@ -82,7 +82,7 @@ __Watcher Configuration steps:__
 5. In the Input tab:
 
   <img src='images/Watcher tab Input.png' ALIGN="left"/>
-  <br><br>
+  <br><br><br><br>
     a. Go to the Title box. Type in the name of the input section of the script (or alternatively select one that was already created from the drop down menu).
 
     b. Go to the Body box. If writing a new script, put the Input code here.
@@ -90,7 +90,7 @@ __Watcher Configuration steps:__
 6. In the Condition tab:
 
   <img src='images/Watcher tab Condition.png' ALIGN="left"/>
-  <br><br>
+  <br><br><br><br>
     a. Go to the Title box. Type in the name of the condition section of the script (or alternatively select one that was already created from the drop-down menu).
 
     b. Go to the Body box. If writing a new script, put the Condition code here.
@@ -98,7 +98,7 @@ __Watcher Configuration steps:__
 7. In the Transform tab:
 
   <img src='images/Watcher tab Transform.png' ALIGN="left"/>
-  <br><br>
+  <br><br><br><br>
     a. Go to the Title box. Type in the name of the transform section of the script (or alternatively select one that was already created from the drop-down menu).
 
     b. Go to the Body box. If writing a new script, put the Transform code here.
@@ -106,7 +106,7 @@ __Watcher Configuration steps:__
 8. In the Actions tab:
 
  <img src='images/Watcher tab Actions.png' ALIGN="left"/>
-<br><br>
+ <br><br><br><br>
     a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete button. Click yes in the pop-up window.
 
     b. Expand the Add action drop down menu. Select webhook.
@@ -144,7 +144,7 @@ __Watcher Configuration steps:__
 9. Select the Raw tab to see the entire script at once.  
 
   <img src='images/Watcher tab Raw.png' ALIGN="left"/>
-  <br><br>
+  <br><br><br><br>
     a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script from here, it is more preferable to use the tabs as described in steps 4 through 8.
 
 
