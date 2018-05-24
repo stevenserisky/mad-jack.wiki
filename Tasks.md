@@ -29,13 +29,13 @@ __Check indexes:__
 
 3. Select the time-period:
 
-      a. Click the clock icon in the upper right-hand corner. Choose one of the following options:
+    a. Click the clock icon in the upper right-hand corner. Choose one of the following options:
 
-          i. Quick tab - Select one of the time ranges from the list.
+      - Quick tab - Select one of the time ranges from the list.
 
-          ii. Relative tab - input the desired time range.
+      - Relative tab - input the desired time range.
 
-          iii. Absolute tab - input the desired time range.
+      - Absolute tab - input the desired time range.
 
 
 __Test Json Script (for searches, etc.):__
@@ -239,18 +239,18 @@ __Check Alarms:__
     a. Click the clock icon/time-period in the upper right-hand corner.     
 
     <img src='images/No Alarms.png' width= 25% height=25% ALIGN="left"/>  
-    <br><br><br><br>
+    <br><br><br>
     b. Choose one of the following options:
 
-      i. Quick tab - Select one of the time ranges from the list.
+      - Quick tab - Select one of the time ranges from the list.
 
       <img src='images/Time Range Quick.png' width= 25% height=25% ALIGN="left"/>
-      <br><br><br><br>
-      ii. Relative tab - input the desired time range.
+      <br><br><br>
+      - Relative tab - input the desired time range.
 
       <img src='images/Time Range Relative.png' width= 25% height=25% ALIGN="left"/>
-      <br><br><br>
-      iii. Absolute tab - input the desired time range.
+      <br><br>
+      - Absolute tab - input the desired time range.
 
       <img src='images/Time Range Absolute.png' width= 25% height=25% ALIGN="left"/>
 <br><br><br>
