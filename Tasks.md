@@ -73,15 +73,15 @@ __Watcher Configuration steps:__
 
 4. In the General tab:
 
-  <img src='images/Watcher tab General.png' width= 25% height=25% ALIGN="left"/>
-<br><br>
+  <img src='images/Watcher tab General.png' ALIGN="left"/>
+<br><br><br>
     a. Go to the Title box. Type in the name of the watcher.
 
       b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
 
 5. In the Input tab:
 
-  <img src='images/Watcher tab Input.png' width= 25% height=25% ALIGN="left"/>
+  <img src='images/Watcher tab Input.png' ALIGN="left"/>
 <br><br>
       a. Go to the Title box. Type in the name of the input section of the script (or alternatively select one that was already created from the drop down menu).
 
@@ -89,7 +89,7 @@ __Watcher Configuration steps:__
 
 6. In the Condition tab:
 
-  <img src='images/Watcher tab Condition.png' width= 25% height=25% ALIGN="left"/>
+  <img src='images/Watcher tab Condition.png' ALIGN="left"/>
 <br><br>
       a. Go to the Title box. Type in the name of the condition section of the script (or alternatively select one that was already created from the drop-down menu).
 
@@ -97,7 +97,7 @@ __Watcher Configuration steps:__
 
 7. In the Transform tab:
 
-  <img src='images/Watcher tab Transform.png' width= 25% height=25% ALIGN="left"/>
+  <img src='images/Watcher tab Transform.png' ALIGN="left"/>
 <br><br>
       a. Go to the Title box. Type in the name of the transform section of the script (or alternatively select one that was already created from the drop-down menu).
 
@@ -105,7 +105,7 @@ __Watcher Configuration steps:__
 
 8. In the Actions tab:
 
- <img src='images/Watcher tab Actions.png' width= 25% height=25% ALIGN="left"/>
+ <img src='images/Watcher tab Actions.png' ALIGN="left"/>
 <br><br>
       a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete button. Click yes in the pop-up window.
 
@@ -143,7 +143,7 @@ __Watcher Configuration steps:__
 
 9. Select the Raw tab to see the entire script at once.  
 
-  <img src='images/Watcher tab Raw.png' width= 25% height=25% ALIGN="left"/>
+  <img src='images/Watcher tab Raw.png' ALIGN="left"/>
 <br><br>
       a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script from here, it is more preferable to use the tabs as described in steps 4 through 8.
 
@@ -155,28 +155,32 @@ __Execute a watcher automatically:__
 
 2. Go to the Watchers tab.
 
+  <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
+  <br><br>
+
 3. Enable the watcher by moving the slider button (under ACTIONS) to the right. The watcher will now automatically execute as scheduled in the script.  
-<br>
+  <br>
   <img src='images/watcher tool bar 4.png' width= 25% height=25% ALIGN="left"/>
-<br><br>
+  <br><br>
 
 4. Moving the slider to the left will disable the watcher.
-<br><br>
+  <br><br>
   <img src='images/watcher tool bar off.png' width= 25% height=25% ALIGN="left"/>
-<br><br>
+  <br><br>
 
 __Execute a watcher manually:__
 
 1. Click the Sentinl  option (left side menu).
 
-2. Go to the Watchers tab.
+2. Go to the Watchers tab. width= 25% height=25%
 
-  <img src='images/Sentinl bar Watcher.png' width= 25% height=25% ALIGN="left"/>
-<br><br>
+  <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
+  <br><br>
+
 3. Click the circle (under ACTIONS).  
 
   <img src='images/watcher tool bar 2.png' width= 25% height=25% ALIGN="left"/>
-<br><br>
+  <br><br>
 4. The watcher will execute immediately one time.
 
 
@@ -187,12 +191,14 @@ __Edit a watcher:__
 
 2. Go to the __Watchers__ tab.
 
-  <img src='images/Sentinl bar Watcher.png' width= 25% height=25% ALIGN="left"/>
-<br><br>
+  <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
+  <br><br>
+
 3. Click the three dots (under ACTIONS).
 
   <img src='images/watcher tool bar 1.png' width= 25% height=25% ALIGN="left"/>
-<br><br>
+  <br><br>
+
 4. Edit the script (see __Watcher Configuration Steps__).
 <br><br>
 
@@ -202,12 +208,12 @@ __Delete a watcher:__
 
 2. Go to the Watchers tab.
 
-  <img src='images/Sentinl bar Watcher.png' width= 25% height=25% ALIGN="left"/>
+  <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
+  <br><br>
 
-<br><br>
 3. Click the trashcan (under ACTIONS). WARNING: This will permanently delete the watcher.
 
-   <img src='images/watcher tool bar 3.png' width= 25% height=25% ALIGN="left"/>
+   <img src='images/watcher tool bar 3.png' width= 25% height=25% ALIGN="left"/> width= 25% height=25%
 <br><br>
 
 __Check Alarms:__
@@ -216,43 +222,48 @@ __Check Alarms:__
 
 2. Go to the ALARMS tab.
 
-    <img src='images/Alarm List.jpg' width= 25% height=25% ALIGN="left"/>
-<br><br><br>
+    <img src='images/Alarm List.jpg' ALIGN="left"/>
+    <br><br><br><br>
+
     a. Select an alarm from the list.
 
     b. Click the three dots to view the information and/or payload.
 
       <img src='images/alarm tool bar - dots.png' width= 25% height=25% ALIGN="left"/>
-<br><br><br><br>
+      <br><br><br><br>
     c. Click the trashcan to delete the alarm.  
 
       <img src='images/alarm tool bar - trash.png' width= 25% height=25% ALIGN="left"/>
-<br><br><br><br>
+      <br><br><br>
+
     NOTE: List will be empty if there are no alarms during the selected time-period.
 
-    <img src='images/No Alarms.png' width= 25% height=25% ALIGN="left"/>
-<br><br><br><br>
-
+    <img src='images/No Alarms.png' ALIGN="left"/>
+    <br><br><br>
+    <br><br><br><br><br>
 3. Change the time-period:
 
     a. Click the clock icon/time-period in the upper right-hand corner.     
 
-    <img src='images/No Alarms.png' width= 25% height=25% ALIGN="left"/>  
+    <img src='images/No Alarms.png' ALIGN="left"/>  
     <br><br><br>
+    <br><br><br><br><br>
     b. Choose one of the following options:
 
       - Quick tab - Select one of the time ranges from the list.
 
-      <img src='images/Time Range Quick.png' width= 25% height=25% ALIGN="left"/>
-      <br><br><br>
+      <img src='images/Time Range Quick.png' ALIGN="left"/>
+      <br><br><br><br>
+
       - Relative tab - input the desired time range.
 
-      <img src='images/Time Range Relative.png' width= 25% height=25% ALIGN="left"/>
+      <img src='images/Time Range Relative.png' ALIGN="left"/>
       <br><br>
       - Absolute tab - input the desired time range.
 
-      <img src='images/Time Range Absolute.png' width= 25% height=25% ALIGN="left"/>
-<br><br><br>
+      <img src='images/Time Range Absolute.png' ALIGN="left"/>
+<br><br><br><br>
+
 __SSH into the Safehouse AP__
 
 1. Open terminal window (keyboard shortcut: command t).
