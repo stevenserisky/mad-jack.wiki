@@ -75,33 +75,33 @@ __Watcher Configuration steps:__
 
   <img src='images/Watcher tab General.png' ALIGN="left"/>
   <br><br><br><br>
-    a. Go to the Title box. Type in the name of the watcher.
+  a. Go to the Title box. Type in the name of the watcher.
 
-    b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
+  b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
 
 5. In the Input tab:
 
   <img src='images/Watcher tab Input.png' ALIGN="left"/>
   <br><br><br><br>
-    a. Go to the Title box. Type in the name of the input section of the script (or alternatively select one that was already created from the drop down menu).
+  a. Go to the Title box. Type in the name of the input section of the script (or alternatively select one that was already created from the drop down menu).
 
-    b. Go to the Body box. If writing a new script, put the Input code here.
+  b. Go to the Body box. If writing a new script, put the Input code here.
 
 6. In the Condition tab:
 
   <img src='images/Watcher tab Condition.png' ALIGN="left"/>
   <br><br><br><br>
-    a. Go to the Title box. Type in the name of the condition section of the script (or alternatively select one that was already created from the drop-down menu).
+  a. Go to the Title box. Type in the name of the condition section of the script (or alternatively select one that was already created from the drop-down menu).
 
-    b. Go to the Body box. If writing a new script, put the Condition code here.
+  b. Go to the Body box. If writing a new script, put the Condition code here.
 
 7. In the Transform tab:
 
   <img src='images/Watcher tab Transform.png' ALIGN="left"/>
   <br><br><br><br>
-    a. Go to the Title box. Type in the name of the transform section of the script (or alternatively select one that was already created from the drop-down menu).
+  a. Go to the Title box. Type in the name of the transform section of the script (or alternatively select one that was already created from the drop-down menu).
 
-    b. Go to the Body box. If writing a new script, put the Transform code here.
+  b. Go to the Body box. If writing a new script, put the Transform code here.
 
 8. In the Actions tab:
 
@@ -129,15 +129,15 @@ __Watcher Configuration steps:__
 
   k. Input:  
 ```
-              { "message": "Found {{payload.hits.total}} Events", "payload": "{{payload.hits.total}}" }
+    {
+      "message": "Found {{payload.hits.total}} Events", "payload": "{{payload.hits.total}}"
+    }
 ```
   l. Input:
 ```
-              {
-
-               "Content-Type": "application/json"
-
-              }
+    {
+      "Content-Type": "application/json"
+    }
 ```
   m. Click Save in the upper right-hand corner of screen.
 
@@ -252,13 +252,13 @@ __Check Alarms:__
 
       - Quick tab - Select one of the time ranges from the list.
         <img src='images/Time Range Quick.png' ALIGN="left"/>
-        <br><br><br><br>
-        <br><br><br><br><br>
+        <br><br><br><br><br><br><br><br><br><br>
+
       - Relative tab - input the desired time range.
 
         <img src='images/Time Range Relative.png' ALIGN="left"/>
-        <br><br><br>
-        <br><br>
+        <br><br><br><br><br><br>
+
       - Absolute tab - input the desired time range.
 
         <img src='images/Time Range Absolute.png' ALIGN="left"/>
