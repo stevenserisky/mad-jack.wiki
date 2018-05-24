@@ -161,9 +161,8 @@ __Execute a watcher automatically:__
 <br><br>
 
 4. Moving the slider to the left will disable the watcher.
-
+<br><br>
   <img src='images/watcher tool bar off.png' width= 25% height=25% ALIGN="left"/>
-' width= 25% height=25% ALIGN="left"/>
 <br><br>
 
 __Execute a watcher manually:__
