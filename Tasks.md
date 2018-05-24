@@ -73,7 +73,7 @@ __Watcher Configuration steps:__
 
 4. In the General tab:
 
-  ![](images/Watcher tab General.png)
+  <img src='images/Watcher tab General.png' width= 25% height=25% ALIGN="left"/>
 
       a. Go to the Title box. Type in the name of the watcher.
 
@@ -81,7 +81,7 @@ __Watcher Configuration steps:__
 
 5. In the Input tab:
 
-  ![](images/Watcher tab Input.png)
+  <img src='images/Watcher tab Input.png' width= 25% height=25% ALIGN="left"/>
 
       a. Go to the Title box. Type in the name of the input section of the script (or alternatively select one that was already created from the drop down menu).
 
@@ -89,7 +89,7 @@ __Watcher Configuration steps:__
 
 6. In the Condition tab:
 
-  ![](images/Watcher tab Condition.png)
+  <img src='images/Watcher tab Condition.png' width= 25% height=25% ALIGN="left"/>
 
       a. Go to the Title box. Type in the name of the condition section of the script (or alternatively select one that was already created from the drop-down menu).
 
@@ -97,7 +97,7 @@ __Watcher Configuration steps:__
 
 7. In the Transform tab:
 
-  ![](images/Watcher tab Transform.png)
+  <img src='images/Watcher tab Transform.png' width= 25% height=25% ALIGN="left"/>
 
       a. Go to the Title box. Type in the name of the transform section of the script (or alternatively select one that was already created from the drop-down menu).
 
@@ -105,7 +105,7 @@ __Watcher Configuration steps:__
 
 8. In the Actions tab:
 
- ![](images/Watcher tab Actions.png)
+ <img src='images/Watcher tab Actions.png' width= 25% height=25% ALIGN="left"/>
 
       a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete button. Click yes in the pop-up window.
 
@@ -143,7 +143,7 @@ __Watcher Configuration steps:__
 
 9. Select the Raw tab to see the entire script at once.  
 
-  ![](images/Watcher tab Raw.png)
+  <img src='images/Watcher tab Raw.png' width= 25% height=25% ALIGN="left"/>
 
       a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script from here, it is more preferable to use the tabs as described in steps 4 through 8.
 
@@ -157,11 +157,11 @@ __Execute a watcher automatically:__
 
 3. Enable the watcher by moving the slider button (under ACTIONS) to the right. The watcher will now automatically execute as scheduled in the script.  
 
-  ![](images/watcher tool bar 4.png)
+  <img src='images/watcher tool bar 4.png' width= 25% height=25% ALIGN="left"/>
 
 4. Moving the slider to the left will disable the watcher.
 
-  ![](images/watcher tool bar off.png)
+  <img src='images/watcher tool bar off.png' width= 25% height=25% ALIGN="left"/>
 
 __Execute a watcher manually:__
 
@@ -169,11 +169,11 @@ __Execute a watcher manually:__
 
 2. Go to the Watchers tab.
 
-  ![](images/Sentinl bar Watcher.png)
+  <img src='images/Sentinl bar Watcher.png' width= 25% height=25% ALIGN="left"/>
 
 3. Click the circle (under ACTIONS).  
 
-  ![](images/watcher tool bar 2.png)
+  <img src='images/watcher tool bar 2.png' width= 25% height=25% ALIGN="left"/>
 
 4. The watcher will execute immediately one time.
 
@@ -185,11 +185,11 @@ __Edit a watcher:__
 
 2. Go to the __Watchers__ tab.
 
-  ![](images/Sentinl bar Watcher.png)
+  <img src='images/Sentinl bar Watcher.png' width= 25% height=25% ALIGN="left"/>
 
 3. Click the three dots (under ACTIONS).
 
-  ![](images/watcher tool bar 1.png)
+  <img src='images/watcher tool bar 1.png' width= 25% height=25% ALIGN="left"/>
 
 4. Edit the script (see __Watcher Configuration Steps__ for steps).
 
@@ -199,11 +199,11 @@ __Delete a watcher:__
 
 2. Go to the Watchers tab.
 
-  ![](images/Sentinl bar Watcher.png)
+  <img src='images/Sentinl bar Watcher.png' width= 25% height=25% ALIGN="left"/>
 
 3. Click the trashcan (under ACTIONS). WARNING: This will permanently delete the watcher.
 
-   ![](images/watcher tool bar 3.png)
+   <img src='images/watcher tool bar 3.png' width= 25% height=25% ALIGN="left"/>
 
 __Check Alarms:__
 
@@ -211,41 +211,41 @@ __Check Alarms:__
 
 2. Go to the ALARMS tab.
 
-    ![](images/Alarm List.jpg)
+    <img src='images/Alarm List.jpg' width= 25% height=25% ALIGN="left"/>
 
     a. Select an alarm from the list.
 
     b. Click the three dots to view the information and/or payload.
 
-      ![](images/alarm tool bar - dots.png)
+      <img src='images/alarm tool bar - dots.png' width= 25% height=25% ALIGN="left"/>
 
     c. Click the trashcan to delete the alarm.  
 
-      ![](images/alarm tool bar - trash.png)
+      <img src='images/alarm tool bar - trash.png' width= 25% height=25% ALIGN="left"/>
 
     NOTE: List will be empty if there are no alarms during the selected time-period.
 
-    ![](images/No Alarms.png)
+    <img src='images/No Alarms.png' width= 25% height=25% ALIGN="left"/>
 
 3. Change the time-period:
 
     a. Click the clock icon/time-period in the upper right-hand corner.     
 
-    ![](images/No Alarms.png)  
+    <img src='images/No Alarms.png' width= 25% height=25% ALIGN="left"/>  
 
     b. Choose one of the following options:
 
       i. Quick tab - Select one of the time ranges from the list.
 
-      ![](images/Time Range Quick.png)
+      <img src='images/Time Range Quick.png' width= 25% height=25% ALIGN="left"/>
 
       ii. Relative tab - input the desired time range.
 
-      ![](images/Time Range Relative.png)
+      <img src='images/Time Range Relative.png' width= 25% height=25% ALIGN="left"/>
 
       iii. Absolute tab - input the desired time range.
 
-      ![](images/Time Range Absolute.png)
+      <img src='images/Time Range Absolute.png' width= 25% height=25% ALIGN="left"/>
 
 __SSH into the Safehouse AP__
 
