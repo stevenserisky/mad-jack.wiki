@@ -73,4 +73,4 @@ __Watcher Configuration steps:__
 
 4. In the General tab:
 
-  ![](images/Watcher tab General.png)
+<img src='images/Watcher tab General.png' width= 25% height=25% ALIGN="left"/>
