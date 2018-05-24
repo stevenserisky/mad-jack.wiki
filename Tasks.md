@@ -251,19 +251,18 @@ __Check Alarms:__
     b. Choose one of the following options:
 
       - Quick tab - Select one of the time ranges from the list.
-
-      <img src='images/Time Range Quick.png' ALIGN="left"/>
-      <br><br><br><br>
-      <br><br><br><br><br>
+        <img src='images/Time Range Quick.png' ALIGN="left"/>
+        <br><br><br><br>
+        <br><br><br><br><br>
       - Relative tab - input the desired time range.
 
-      <img src='images/Time Range Relative.png' ALIGN="left"/>
-      <br><br><br>
-      <br><br>
+        <img src='images/Time Range Relative.png' ALIGN="left"/>
+        <br><br><br>
+        <br><br>
       - Absolute tab - input the desired time range.
 
-      <img src='images/Time Range Absolute.png' ALIGN="left"/>
-<br><br><br><br>
+        <img src='images/Time Range Absolute.png' ALIGN="left"/>
+        <br><br><br><br>
 
 __SSH into the Safehouse AP__
 
