@@ -35,7 +35,7 @@ Tool for collecting, parsing, and storing logs for future use.
 <img src='images/Sentinl_logo.png' width= 10% height=10% ALIGN="left"/>
 <br><br><br>
 Plugin for Elasticsearch that allows the creation of watcher (alert) scripts written in JSon that search for and report anomalies. Json (JavaScript Object Notation) is a lightweight subset of the JavaScript programming language which is used for transferring data.  
-
+<br>
 
 <img src='images/Webhooks.png' width= 20% height=20% ALIGN="left"/>
 <br><br><br>
