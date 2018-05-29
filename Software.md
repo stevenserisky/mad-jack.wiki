@@ -12,15 +12,12 @@ Wireshark and Tshark should both be installed onto the laptop and configured to 
 
 
 <img src='images/elastic_search.png' width=35% height=35% ALIGN="left"/>
-
-<br><br><br><br><br>
-
+<br><br><br><br><br><br>
 Open-source search and analytics engine that is installed on the laptop.
-
 
 <br><br>
 <img src='images/kibana-logo.png' width= 20% height=20% ALIGN="left"/>
-<br><br><br>
+<br><br><br><br>
 Web interface that is used to visualize the Elasticsearch data.
 
 <br><br>
@@ -49,10 +46,12 @@ Event notification via HTTP POST (occurs when something happens and posts the me
 Each watcher uses a webhook that downloads "hits" into an Elasticsearch index.
 
 The "hits" automatically generate an event in the Safehouse 3d model such as turning an icon into a different color. This means that a potential malicious event has been detected.
+<br><br>
 
 <h2>Watchers</h2>
 <br>
 The following five Watchers were created:
+<br><br>
 
 ![](images/Watcher_table.png)
 
