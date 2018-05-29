@@ -15,7 +15,7 @@ Wireshark and Tshark should both be installed onto the laptop and configured to 
 <br><br><br><br><br><br>
 Open-source search and analytics engine that is installed on the laptop.
 
-<br><br>
+<br><br><br>
 <img src='images/kibana-logo.png' width= 20% height=20% ALIGN="left"/>
 <br><br><br><br>
 Web interface that is used to visualize the Elasticsearch data.
