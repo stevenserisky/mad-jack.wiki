@@ -298,6 +298,7 @@ __Useful Linux terminal commands__
 
 <img src='images/docker ps -a.png' ALIGN="left"/>
 <br><br>
+
 3. Type the following to shut down the laptop:
-<br>
+
 <img src='images/shutdown -r.png' ALIGN="left"/>
