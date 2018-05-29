@@ -215,11 +215,13 @@
   <br><br>
 
 3. Enable the watcher by moving the slider button (under ACTIONS) to the right. The watcher will now automatically execute as scheduled in the script.  
+
   <br>
   <img src='images/watcher tool bar 4.png' width= 25% height=25% ALIGN="left"/>
   <br><br>
 
 4. Moving the slider to the left will disable the watcher.
+
   <br><br>
   <img src='images/watcher tool bar off.png' width= 25% height=25% ALIGN="left"/>
   <br><br>
@@ -241,6 +243,7 @@
 
   <img src='images/watcher tool bar 2.png' width= 25% height=25% ALIGN="left"/>
   <br><br>
+
 4. The watcher will execute immediately one time.
 
 <a href="#top">back to top</a>
