@@ -294,6 +294,10 @@ __Useful Linux terminal commands__
 
 1. Open a terminal window (keyboard shortcut: command t).
 
-2. Type the following command to show all running docker processes.
+2. Type the following command to show all running docker processes:
 
+<img src='images/docker ps -a.png' ALIGN="left"/>
+<br><br>
 3. Type the following to shut down the laptop:
+
+<img src='images/shutdown -r.png' ALIGN="left"/>
