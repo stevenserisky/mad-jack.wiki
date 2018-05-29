@@ -1,6 +1,7 @@
-<h2>Resources</h2>
 
-Elasticsearch/Kibana:
+## Resources
+
+#### Elasticsearch/Kibana:
 
 Elasticsearch: https://www.elastic.co/
 
@@ -12,7 +13,7 @@ https://github.com/sofwerx/swx-devops/blob/master/local/swx-bluerange0/swx-bluer
 
 https://github.com/sofwerx/swx-devops/blob/master/local/swx-bluerange0/swx-bluerange0.yml#L652
 
-Wireshark:
+#### Wireshark:
 
 Wireshark: https://www.wireshark.org/
 
@@ -22,13 +23,13 @@ Implement privilege separation: https://jlospinoso.github.io/software/wireshark/
 
 https://github.com/sofwerx/es-tshark/
 
-Sentinl:
+#### Sentinl:
 
 https://github.com/sirensolutions/sentinl
 
 http://sentinl.readthedocs.io/en/latest/
 
-Network Tap (USR4503):
+#### Network Tap (USR4503):
 
 Information: https://multi-link.net/products/network-taps/usr4503-101001000-copper-aggregation-tap/
 
@@ -36,8 +37,6 @@ Manual: http://support.usr.com/support/4503/4503-files/4503-ig.pdf
 
 Datasheet: https://multi-link.net/wp-content/uploads/ML-USR4503-Network-Tap-Data-Sheet.pdf
 
-Network Tap Resource: https://en.wikipedia.org/wiki/Network_tap
+  Network Tap Resource: https://en.wikipedia.org/wiki/Network_tap
 
-PhantomJS
-
-      Install instructions: https://www.vultr.com/docs/how-to-install-phantomjs-on-ubuntu-16-04
+#### PhantomJS
