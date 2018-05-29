@@ -3,7 +3,7 @@
 
 #### Elasticsearch/Kibana:
 
-Elasticsearch: https://www.elastic.co/
+https://www.elastic.co/
 
 Install Instructions: https://www.elastic.co/guide/en/elasticsearch/reference/current/deb.html
 
@@ -15,7 +15,7 @@ https://github.com/sofwerx/swx-devops/blob/master/local/swx-bluerange0/swx-bluer
 
 #### Wireshark:
 
-Wireshark: https://www.wireshark.org/
+https://www.wireshark.org/
 
 Install: https://www.linuxtechi.com/install-use-wireshark-debian-9-ubuntu/
 
