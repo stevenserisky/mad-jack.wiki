@@ -1,5 +1,5 @@
 #### <a name="#top">List of Tasks with Step by Step Instructions</a>
-<br>
+
 <a href="#1">Install the Network Tap</a>
 
 <a href="#2">Logon to bluerange0 Elasticsearch/Kibana</a>
@@ -24,7 +24,12 @@
 
 <a href="#12">Check Alarms</a>
 
-<br>
+<a href="#13">SSH into the Safehouse AP</a>
+
+<a href="#14">access Safehouse AP through Web Interface</a>
+
+<A HREF="#15">Useful Linux Terminal Commands</a>
+<br><br></br>
 
 <a name="1">__Install the Network Tap:__</a>
 
@@ -36,8 +41,11 @@
 
 3. Run an ethernet cable from port C directly to the laptop.
 
+<a href="#top">back to top</a>
 
-<a name="2">__Logon to Elasticsearch/Kibana:__</a> 
+<br><br>
+
+<a name="2">__Logon to Elasticsearch/Kibana:__</a>
 
 1. Open the Chrome browser (works best in this browser).
 
@@ -49,7 +57,11 @@
 
 4. Enter password
 
-__Check indexes:__  
+<a href="#top">back to top</a>
+
+<br><br>
+
+<a name="3">__Check indexes:__</a>  
 
 1. Click the Discover option (left side menu).
 
@@ -65,8 +77,11 @@ __Check indexes:__
 
       - Absolute tab - input the desired time range.
 
+<a href="#top">back to top</a>
 
-__Test Json Script (for searches, etc.):__
+<br><br>
+
+<a name="4">__Test Json Script (for searches, etc.):__</a>
 
 1. Click the Dev Tools option (left side menu).
 
@@ -74,8 +89,11 @@ __Test Json Script (for searches, etc.):__
 
 3. View results in right panel.
 
+<a href="#top">back to top</a>
 
-__Check Index sizes:__
+<br><br>
+
+<a name="5">__Check Index sizes:__</a>
 
 1. Click the Monitoring option (left side menu).
 
@@ -83,15 +101,21 @@ __Check Index sizes:__
 
 3. Scroll through list to see data on the indexes.
 
+<a href="#top">back to top</a>
 
-__View the Dashboard:__
+<br><br>
+
+<a name="6">__View the Dashboard:__</a>
 
 1. Click the Dashboard option (left side menu).
 
 2. Navigate through the entries.
 
+<a href="#top">back to top</a>
 
-__Watcher Configuration steps:__
+<br><br>
+
+<a name="7">__Watcher Configuration steps:__</a>
 
 1. Click the Sentinl  option (left side menu).
 
@@ -176,7 +200,11 @@ __Watcher Configuration steps:__
   a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script from here, it is more preferable to use the tabs as described in steps 4 through 8.
   <br>
 
-__Execute a watcher automatically:__
+<a href="#top">back to top</a>
+
+<br><br>
+
+<a name="8">__Execute a watcher automatically:__</a>
 
 
 1. Click the Sentinl  option (left side menu).
@@ -196,7 +224,11 @@ __Execute a watcher automatically:__
   <img src='images/watcher tool bar off.png' width= 25% height=25% ALIGN="left"/>
   <br><br>
 
-__Execute a watcher manually:__
+<a href="#top">back to top</a>
+
+<br><br>
+
+<a name="9">__Execute a watcher manually:__</a>
 
 1. Click the Sentinl  option (left side menu).
 
@@ -211,9 +243,11 @@ __Execute a watcher manually:__
   <br><br>
 4. The watcher will execute immediately one time.
 
+<a href="#top">back to top</a>
 
+<br><br>
 
-__Edit a watcher:__
+<a name="10">__Edit a watcher:__</a>
 
 1. Click the __Sentinl__  option (left side menu).
 
@@ -230,7 +264,11 @@ __Edit a watcher:__
 4. Edit the script (see __Watcher Configuration Steps__).
 <br><br>
 
-__Delete a watcher:__
+<a href="#top">back to top</a>
+
+<br><br>
+
+<a name="11">__Delete a watcher:__</a>
 
 1. Click the Sentinl option (left side menu).
 
@@ -244,7 +282,11 @@ __Delete a watcher:__
    <img src='images/watcher tool bar 3.png' width= 25% height=25% ALIGN="left"/> width= 25% height=25%
 <br><br>
 
-__Check Alarms:__
+<a href="#top">back to top</a>
+
+<br><br>
+
+<a name="12">__Check Alarms:__</a>
 
 1. Click the Sentinl  option (left side menu).
 
@@ -292,7 +334,11 @@ __Check Alarms:__
         <img src='images/Time Range Absolute.png' ALIGN="left"/>
         <br><br><br><br>
 
-__SSH into the Safehouse AP__
+  <a href="#top">back to top</a>
+
+  <br><br>
+
+<a name="13">__SSH into the Safehouse AP__</a>
 
 1. Open terminal window (keyboard shortcut: command t).
 
@@ -306,7 +352,11 @@ __SSH into the Safehouse AP__
 
 4. Type the desired submenu (left column) to navigate through the options.
 
-__Access Safehouse AP through Web interface__
+<a href="#top">back to top</a>
+
+<br><br>
+
+<a name="14">__Access Safehouse AP through Web interface__</a>
 
 1. Open a browser window.
 
@@ -318,7 +368,11 @@ __Access Safehouse AP through Web interface__
 
 5. Navigate through the menus (left hand side).
 
-__Useful Linux terminal commands__
+<a href="#top">back to top</a>
+
+<br><br>
+
+<a name="15">__Useful Linux terminal commands__</a>
 
 1. Open a terminal window (keyboard shortcut: command t).
 
@@ -330,3 +384,7 @@ __Useful Linux terminal commands__
 3. Type the following to shut down the laptop:
 
 <img src='images/shutdown -r.png' ALIGN="left"/>
+<br><br>
+<a href="#top">back to top</a>
+
+<br><br>
