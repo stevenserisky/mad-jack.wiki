@@ -254,7 +254,7 @@
 2. Go to the __Watchers__ tab.
 
   <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
-  <br><br>
+  <br><br><br>
 
 3. Click the three dots (under ACTIONS).
 
@@ -275,11 +275,11 @@
 2. Go to the Watchers tab.
 
   <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
-  <br><br>
+  <br><br><br>
 
 3. Click the trashcan (under ACTIONS). WARNING: This will permanently delete the watcher.
 
-   <img src='images/watcher tool bar 3.png' width= 25% height=25% ALIGN="left"/> width= 25% height=25%
+   <img src='images/watcher tool bar 3.png' width= 25% height=25% ALIGN="left" width= 25% height=25%/>
 <br><br>
 
 <a href="#top">back to top</a>
@@ -300,7 +300,8 @@
     b. Click the three dots to view the information and/or payload.
 
       <img src='images/alarm tool bar - dots.png' width= 25% height=25% ALIGN="left"/>
-      <br><br><br><br>
+      <br><br><br>
+
     c. Click the trashcan to delete the alarm.  
 
       <img src='images/alarm tool bar - trash.png' width= 25% height=25% ALIGN="left"/>
