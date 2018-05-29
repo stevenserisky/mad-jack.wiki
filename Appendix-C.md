@@ -1,10 +1,10 @@
 ### Watcher Scripts
 
-Safehouse AP: connected devices
+<a href="Safehouse AP: connected devices">Safehouse AP: connected devices</a>
 
-Safehouse AP: ssh attempts
+<a href="Safehouse AP: ssh attempts">Safehouse AP: ssh attempts</a>
 
-Camera: connected devices
+<a href="Camera: connected devices">Camera: connected devices</a>
 
 #### Safehouse AP: connected devices
 
