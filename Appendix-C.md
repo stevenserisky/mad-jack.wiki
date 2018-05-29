@@ -1,6 +1,6 @@
 ## Safehouse AP: connected devices
-    ```JavaScript
-    {
+```JavaScript
+{
     "search": {
       "request": {
         "index": [
@@ -48,5 +48,5 @@
         }
       }
     }
-    }
-    ```
+}
+```
