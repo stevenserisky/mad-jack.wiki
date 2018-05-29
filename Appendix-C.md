@@ -1,11 +1,11 @@
 ### Watcher Scripts
 
 <br>
-<a href="1">Safehouse AP: connected devices</a>
+<a href="#1">Safehouse AP: connected devices</a>
 
-<a href="2">Safehouse AP: ssh attempts</a>
+<a href="#2">Safehouse AP: ssh attempts</a>
 
-<a href="3">Camera: connected devices</a>
+<a href="#3">Camera: connected devices</a>
 <br><br>
 
 <p id="1">#### Safehouse AP: connected devices</p>
