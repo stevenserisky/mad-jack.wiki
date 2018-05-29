@@ -8,7 +8,7 @@
 <a href="#3">Camera: connected devices</a>
 <br><br>
 
-<p id="1">#### Safehouse AP: connected devices</p>
+#### <p id="1">Safehouse AP: connected devices</p>
 
 ```JavaScript
 {
@@ -61,7 +61,7 @@
   }
 }
 ```
-<p id="1">#### Safehouse AP: ssh attempts</p>
+#### <p id="1">Safehouse AP: ssh attempts</p>
 
 ```JavaScript
 {
@@ -103,7 +103,7 @@
 }
 ```
 
-<p id="3">#### Camera: connected devices</p>
+#### <p id="3">Camera: connected devices</p>
 
 ```JavaScript
 {
@@ -160,3 +160,4 @@
     }
   }
 }
+```
