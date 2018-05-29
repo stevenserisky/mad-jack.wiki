@@ -50,6 +50,8 @@ Each watcher uses a webhook that downloads "hits" into an Elasticsearch index.
 
 The "hits" automatically generate an event in the Safehouse 3d model such as turning an icon into a different color. This means that a potential malicious event has been detected.
 
+<h2>Watchers</h2>
+<br>
 The following five Watchers were created:
 
 ![](images/Watcher_table.png)
