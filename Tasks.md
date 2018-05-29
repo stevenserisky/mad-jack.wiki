@@ -1,4 +1,32 @@
-__Install the Network Tap:__
+#### <a name="#top">List of Tasks with Step by Step Instructions</a>
+<br>
+<a href="#1">Install the Network Tap</a>
+
+<a href="#2">Logon to bluerange0 Elasticsearch/Kibana</a>
+
+<a href="#3">Check indexes</a>
+
+<a href="#4">Test Json Script (for searches, etc.)</a>
+
+<a href="#5">Check Index sizes</a>
+
+<a href="#6">View the Dashboard</a>
+
+<a href="#7">Watcher Configuration steps</a>
+
+<a href="#8">Execute a watcher automatically</a>
+
+<a href="#9">Execute a watcher manually</a>
+
+<a href="#10">Edit a watcher</a>
+
+<a href="#11">Delete a watcher</a>
+
+<a href="#12">Check Alarms</a>
+
+<br>
+
+<a name="1">__Install the Network Tap:__</a>
 
 1. Plug Internet cable into port A.
 
@@ -9,7 +37,7 @@ __Install the Network Tap:__
 3. Run an ethernet cable from port C directly to the laptop.
 
 
-__Logon to Elasticsearch/Kibana:__  
+<a name="2">__Logon to Elasticsearch/Kibana:__</a> 
 
 1. Open the Chrome browser (works best in this browser).
 
