@@ -213,7 +213,7 @@
 2. Go to the Watchers tab.
 
   <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
-  <br><br>
+  <br><br><br>
 
 3. Enable the watcher by moving the slider button (under ACTIONS) to the right. The watcher will now automatically execute as scheduled in the script.  
 
@@ -233,10 +233,10 @@
 
 1. Click the Sentinl  option (left side menu).
 
-2. Go to the Watchers tab. width= 25% height=25%
+2. Go to the Watchers tab.
 
   <img src='images/Sentinl bar Watcher.png' ALIGN="left"/>
-  <br><br>
+  <br><br><br>
 
 3. Click the circle (under ACTIONS).  
 
