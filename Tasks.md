@@ -168,7 +168,8 @@
 
   &nbsp; &nbsp; &nbsp; d. Check the alarm box.
 
-  &nbsp; &nbsp; &nbsp; e. Check the save payload box ONLY if you want the watcher to save the payload (packet information such as IP addresses, etc.)
+  &nbsp; &nbsp; &nbsp; e. Check the save payload box ONLY if you want the watcher to save the payload
+  &nbsp; &nbsp; &nbsp;(packet information such as IP addresses, etc.)
 
   &nbsp; &nbsp; &nbsp; f. Customize the title.
 
