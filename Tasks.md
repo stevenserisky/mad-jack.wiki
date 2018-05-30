@@ -181,13 +181,13 @@
   &nbsp; &nbsp; &nbsp; j. Input the path (/).
 
   &nbsp; &nbsp; &nbsp; k. Input:  
-```
+```JavaScript
     {
       "message": "Found {{payload.hits.total}} Events", "payload": "{{payload.hits.total}}"
     }
 ```
   &nbsp; &nbsp; &nbsp; l. Input:
-```
+```JavaScript
     {
       "Content-Type": "application/json"
     }
