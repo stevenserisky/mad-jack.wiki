@@ -136,7 +136,7 @@
 
   <img src='images/Watcher tab Input.png' ALIGN="left"/>
   <br><br><br><br>
-  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the input section of the script (or alternatively select &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; one that was already created from the drop down menu).
+  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the input section of the script (or alternatively select &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; one that was already created from the drop down menu).
 
   &nbsp; &nbsp; &nbsp; b. Go to the Body box. If writing a new script, put the Input code here.
 
