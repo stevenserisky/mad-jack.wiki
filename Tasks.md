@@ -198,7 +198,8 @@
 
   <img src='images/Watcher tab Raw.png' ALIGN="left"/>
   <br><br><br><br>
-  &nbsp; &nbsp; &nbsp; a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; from here, it is more preferable to use the tabs as described in steps 4 through 8.
+  &nbsp; &nbsp; &nbsp; a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script
+  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; from here, it is more preferable to use the tabs as described in steps 4 through 8.
   <br><br>
 
 <a href="#top">back to top</a>
