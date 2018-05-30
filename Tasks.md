@@ -160,7 +160,7 @@
 
  <img src='images/Watcher tab Actions.png' ALIGN="left"/>
  <br><br><br><br>
-  &nbsp; &nbsp; &nbsp; a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete &nbsp; &nbsp; &nbsp; &nbsp; button. Click yes in the pop-up window.
+  &nbsp; &nbsp; &nbsp; a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; button. Click yes in the pop-up window.
 
   &nbsp; &nbsp; &nbsp; b. Expand the Add action drop down menu. Select webhook.
 
@@ -168,7 +168,7 @@
 
   &nbsp; &nbsp; &nbsp; d. Check the alarm box.
 
-  &nbsp; &nbsp; &nbsp; e. Check the save payload box ONLY if you want the watcher to save the payload (packet &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; information such as IP addresses, etc.)
+  &nbsp; &nbsp; &nbsp; e. Check the save payload box ONLY if you want the watcher to save the payload (packet &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; information such as IP addresses, etc.)
 
   &nbsp; &nbsp; &nbsp; f. Customize the title.
 
