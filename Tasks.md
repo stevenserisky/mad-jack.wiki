@@ -136,7 +136,7 @@
 
   <img src='images/Watcher tab Input.png' ALIGN="left"/>
   <br><br><br><br>
-  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the input section of the script (or alternatively select &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; one that was already created from the drop down menu).
+  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the input section of the script (or alternatively select &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; one that was already created from the drop down menu).
 
   &nbsp; &nbsp; &nbsp; b. Go to the Body box. If writing a new script, put the Input code here.
 
@@ -144,7 +144,7 @@
 
   <img src='images/Watcher tab Condition.png' ALIGN="left"/>
   <br><br><br><br>
-  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the condition section of the script (or alternatively &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; select one that was already created from the drop-down menu).
+  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the condition section of the script (or alternatively &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; select one that was already created from the drop-down menu).
 
   &nbsp; &nbsp; &nbsp; b. Go to the Body box. If writing a new script, put the Condition code here.
 
@@ -152,7 +152,7 @@
 
   <img src='images/Watcher tab Transform.png' ALIGN="left"/>
   <br><br><br><br>
-  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the transform section of the script (or alternatively &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; select one that was already created from the drop-down menu).
+  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the transform section of the script (or alternatively &nbsp; &nbsp; &nbsp; &nbsp; select one that was already created from the drop-down menu).
 
   &nbsp; &nbsp; &nbsp; b. Go to the Body box. If writing a new script, put the Transform code here.
 
@@ -160,7 +160,7 @@
 
  <img src='images/Watcher tab Actions.png' ALIGN="left"/>
  <br><br><br><br>
-  &nbsp; &nbsp; &nbsp; a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; button. Click yes in the pop-up window.
+  &nbsp; &nbsp; &nbsp; a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; button. Click yes in the pop-up window.
 
   &nbsp; &nbsp; &nbsp; b. Expand the Add action drop down menu. Select webhook.
 
