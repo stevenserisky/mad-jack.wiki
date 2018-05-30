@@ -128,9 +128,9 @@
   <img src='images/Watcher tab General.png' ALIGN="left"/>
   <br><br><br><br>
 
-  &nbsp;a. Go to the Title box. Type in the name of the watcher.
+  &nbsp; a. Go to the Title box. Type in the name of the watcher.
 
-  &nbsp;b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
+  &nbsp; b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
 
 5. In the Input tab:
 
@@ -199,7 +199,7 @@
   <img src='images/Watcher tab Raw.png' ALIGN="left"/>
   <br><br><br><br>
   a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script from here, it is more preferable to use the tabs as described in steps 4 through 8.
-  <br>
+  <br><br>
 
 <a href="#top">back to top</a>
 
@@ -335,7 +335,8 @@
       - Absolute tab - input the desired time range.
 
         <img src='images/Time Range Absolute.png' ALIGN="left"/>
-        <br><br><br><br>
+
+        <br><br><br><br><br><br>
 
   <a href="#top">back to top</a>
 
@@ -381,13 +382,14 @@
 
 2. Type the following command to show all running docker processes:
 
-<img src='images/docker ps -a.png' ALIGN="left"/>
-<br><br>
+    <img src='images/docker ps -a.png' ALIGN="left"/>
+    <br><br>
 
 3. Type the following to shut down the laptop:
 
-<img src='images/shutdown -r.png' ALIGN="left"/>
-<br><br>
+  <img src='images/shutdown -r.png' ALIGN="left"/>
+  <br><br>
+
 <a href="#top">back to top</a>
 
 <br><br>
