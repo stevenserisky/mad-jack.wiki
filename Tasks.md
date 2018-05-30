@@ -128,9 +128,9 @@
   <img src='images/Watcher tab General.png' ALIGN="left"/>
   <br><br><br><br>
 
-  &nbsp; a. Go to the Title box. Type in the name of the watcher.
+  &nbsp;&nbsp;&nbsp; a. Go to the Title box. Type in the name of the watcher.
 
-  &nbsp; b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
+  &nbsp;&nbsp;&nbsp; b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
 
 5. In the Input tab:
 
