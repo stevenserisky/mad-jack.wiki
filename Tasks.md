@@ -128,77 +128,77 @@
   <img src='images/Watcher tab General.png' ALIGN="left"/>
   <br><br><br><br>
 
-  &nbsp;&nbsp;&nbsp; a. Go to the Title box. Type in the name of the watcher.
+  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the watcher.
 
-  &nbsp;&nbsp;&nbsp; b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
+  &nbsp; &nbsp; &nbsp; b. Go to the Schedule box. Type in the schedule (e.g. every 5 seconds). This will tell the watcher how often to run.
 
 5. In the Input tab:
 
   <img src='images/Watcher tab Input.png' ALIGN="left"/>
   <br><br><br><br>
-  a. Go to the Title box. Type in the name of the input section of the script (or alternatively select one that was already created from the drop down menu).
+  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the input section of the script (or alternatively select one that was already created from the drop down menu).
 
-  b. Go to the Body box. If writing a new script, put the Input code here.
+  &nbsp; &nbsp; &nbsp; b. Go to the Body box. If writing a new script, put the Input code here.
 
 6. In the Condition tab:
 
   <img src='images/Watcher tab Condition.png' ALIGN="left"/>
   <br><br><br><br>
-  a. Go to the Title box. Type in the name of the condition section of the script (or alternatively select one that was already created from the drop-down menu).
+  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the condition section of the script (or alternatively select one that was already created from the drop-down menu).
 
-  b. Go to the Body box. If writing a new script, put the Condition code here.
+  &nbsp; &nbsp; &nbsp; b. Go to the Body box. If writing a new script, put the Condition code here.
 
 7. In the Transform tab:
 
   <img src='images/Watcher tab Transform.png' ALIGN="left"/>
   <br><br><br><br>
-  a. Go to the Title box. Type in the name of the transform section of the script (or alternatively select one that was already created from the drop-down menu).
+  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the transform section of the script (or alternatively select one that was already created from the drop-down menu).
 
-  b. Go to the Body box. If writing a new script, put the Transform code here.
+  &nbsp; &nbsp; &nbsp; b. Go to the Body box. If writing a new script, put the Transform code here.
 
 8. In the Actions tab:
 
  <img src='images/Watcher tab Actions.png' ALIGN="left"/>
  <br><br><br><br>
-  a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete button. Click yes in the pop-up window.
+  &nbsp; &nbsp; &nbsp; a. Click the > in the email_admin box (right side of the box). Scroll down and click the delete button. Click yes in the pop-up window.
 
-  b. Expand the Add action drop down menu. Select webhook.
+  &nbsp; &nbsp; &nbsp; b. Expand the Add action drop down menu. Select webhook.
 
-  c. Click the > in the New webhook action box (right side of the box).  
+  &nbsp; &nbsp; &nbsp; c. Click the > in the New webhook action box (right side of the box).  
 
-  d. Check the alarm box.
+  &nbsp; &nbsp; &nbsp; d. Check the alarm box.
 
-  e. Check the save payload box ONLY if you want the watcher to save the payload (packet information such as IP addresses, etc.)
+  &nbsp; &nbsp; &nbsp; e. Check the save payload box ONLY if you want the watcher to save the payload (packet information such as IP addresses, etc.)
 
-  f. Customize the title.
+  &nbsp; &nbsp; &nbsp; f. Customize the title.
 
-  g. Select POST from the Method drop down menu.
+  &nbsp; &nbsp; &nbsp; g. Select POST from the Method drop down menu.
 
-  h. Input the Host's IP address.
+  &nbsp; &nbsp; &nbsp; h. Input the Host's IP address.
 
-  i. Input the port number.
+  &nbsp; &nbsp; &nbsp; i. Input the port number.
 
-  j. Input the path (/).
+  &nbsp; &nbsp; &nbsp; j. Input the path (/).
 
-  k. Input:  
+  &nbsp; &nbsp; &nbsp; k. Input:  
 ```
     {
       "message": "Found {{payload.hits.total}} Events", "payload": "{{payload.hits.total}}"
     }
 ```
-  l. Input:
+  &nbsp; &nbsp; &nbsp; l. Input:
 ```
     {
       "Content-Type": "application/json"
     }
 ```
-  m. Click Save in the upper right-hand corner of screen.
+  &nbsp; &nbsp; &nbsp; m. Click Save in the upper right-hand corner of screen.
 
 9. Select the Raw tab to see the entire script at once.  
 
   <img src='images/Watcher tab Raw.png' ALIGN="left"/>
   <br><br><br><br>
-  a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script from here, it is more preferable to use the tabs as described in steps 4 through 8.
+  &nbsp; &nbsp; &nbsp; a. The script can be viewed in its entirety from this tab. Although it is possible to edit the script from here, it is more preferable to use the tabs as described in steps 4 through 8.
   <br><br>
 
 <a href="#top">back to top</a>
