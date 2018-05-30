@@ -144,7 +144,7 @@
 
   <img src='images/Watcher tab Condition.png' ALIGN="left"/>
   <br><br><br><br>
-  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the condition section of the script (or alternatively &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; select one that was already created from the drop-down menu).
+  &nbsp; &nbsp; &nbsp; a. Go to the Title box. Type in the name of the condition section of the script (or alternatively &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; select one that was already created from the drop-down menu).
 
   &nbsp; &nbsp; &nbsp; b. Go to the Body box. If writing a new script, put the Condition code here.
 
