@@ -56,3 +56,4 @@ The following five Watchers were created:
 ![](images/Watcher_table.png)
 
 See [Appendix C](https://github.com/stevenserisky/mad-jack/wiki/Appendix-C) to view the watcher scripts
+<img src='images/google.png' width= 25% height=25% ALIGN="left"/>
